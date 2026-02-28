@@ -1,0 +1,20 @@
+{
+  "agents": {
+    "portfolio_assistant": {
+      "agent_id": "69a2a34896ed232cfb0c7d1b",
+      "name": "Portfolio Assistant Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "has_knowledge_base": true,
+      "rag_id": "69a2a33300c2d274880f6f7a",
+      "rag_name": "himangshuportfoliokbp09y"
+    }
+  },
+  "knowledge_bases": {
+    "himangshu_portfolio_kb": {
+      "rag_id": "69a2a33300c2d274880f6f7a",
+      "rag_name": "himangshuportfoliokbp09y",
+      "description": "Knowledge base containing Himangshu Mushahary's portfolio content including bio, case studies, skills, testimonials, process descriptions, and contact information."
+    }
+  }
+}

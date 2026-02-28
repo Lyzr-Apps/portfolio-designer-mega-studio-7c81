@@ -1,0 +1,51 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Visitor Chat Message",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "portfolio_assistant",
+      "type": "Agent",
+      "label": "Portfolio Assistant Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Agent Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "portfolio_assistant"
+    },
+    {
+      "source": "portfolio_assistant",
+      "target": "output_node"
+    }
+  ],
+  "agents": [
+    {
+      "node_id": "portfolio_assistant",
+      "agent_id": "69a2a34896ed232cfb0c7d1b",
+      "name": "Portfolio Assistant Agent",
+      "description": "Answers visitor questions about Himangshu's design work, process, skills, case studies, testimonials, and contact info by searching the portfolio knowledge base.",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "has_knowledge_base": true,
+      "rag_id": "69a2a33300c2d274880f6f7a",
+      "rag_name": "himangshuportfoliokbp09y",
+      "image_output": false,
+      "voice_output": false,
+      "file_output": false,
+      "agent_type": "json"
+    }
+  ]
+}

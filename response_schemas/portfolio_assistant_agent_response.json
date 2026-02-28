@@ -1,0 +1,28 @@
+{
+  "agent_name": "Portfolio Assistant Agent",
+  "agent_id": "69a2a34896ed232cfb0c7d1b",
+  "description": "Answers visitor questions about Himangshu's design work, process, skills, case studies, testimonials, and contact info by searching the portfolio knowledge base. Responds in a friendly, professional tone reflecting Himangshu's brand.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "sources": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "answer": "The conversational response to the visitor's question",
+    "sources": [
+      "sample string"
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
